@@ -1,9 +1,9 @@
 app-id: bd.com.zihad.BengalDownloadManager
 runtime: org.kde.Platform
-runtime-version: '6.11'
+runtime-version: '6.12'
 sdk: org.kde.Sdk
 base: com.riverbankcomputing.PyQt.BaseApp
-base-version: '6.11'
+base-version: '6.12'
 command: bengal-download-manager
 
 cleanup-commands:
