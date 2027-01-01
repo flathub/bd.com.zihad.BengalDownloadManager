@@ -31,5 +31,5 @@ modules:
     buildsystem: cmake
     sources:
       - type: archive
-        url: https://github.com/tazihad/bengal-download-manager/archive/refs/tags/v0.3.28.tar.gz
-        sha256: 7f33bab4bb7e9a7d023e59dcff93690ab305211fb835474cabb19a04c7b3e886
+        url: https://github.com/tazihad/bengal-download-manager/archive/refs/tags/v0.3.29.tar.gz
+        sha256: 904e5d97c1106fb4b744b569691cb467c104d7d171ff31d71929a3a0ce5d0481
